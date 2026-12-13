@@ -344,6 +344,7 @@ def generate_category_page(paddle_list, category_name, category_slug, descriptio
     paddles = load_data()['paddles']
     all_categories = [
         ('power', '💥', 'Power Paddles', 'Maximum pop and power for aggressive players'),
+        ('latest-releases', '🆕', 'Latest Releases', 'Newest paddles — reviewed in 2026'),
         ('elongated', '📏', 'Elongated Shape', 'Reach and leverage with an elongated face'),
         ('MPP', '🧊', 'MPP Foam Core', 'Softer, springy feel — closer to Luzz Pro 4 Inferno'),
         ('EPP', '🔥', 'EPP Foam Core', 'Firmer, more connected feel'),
@@ -357,6 +358,7 @@ def generate_category_page(paddle_list, category_name, category_slug, descriptio
                        or slug == 'elongated' and p['shape'] == 'elongated'
                        or slug == 'MPP' and p['foam_type'] == 'MPP'
                        or slug == 'EPP' and p['foam_type'] == 'EPP'
+                       or slug == 'latest-releases' and any(int(v.get('date', '0000').split('-')[0]) >= 2026 for v in p.get('youtube_videos', []))
                        or slug == 'budget' and p.get('price_max', 9999) <= 120)
             category_links += f'''<a href="{slug}.html" class="category-card">
                 <span class="category-icon">{icon}</span>
@@ -1192,6 +1194,29 @@ def main():
     if budget_paddles:
         generate_category_page(budget_paddles, 'Budget Picks', 'budget', 'Top performance without breaking the bank. Under $120.')
         print(f"   ✅ Budget Picks ({len(budget_paddles)} paddles) → pages/categories/budget.html")
+
+    # Generate Latest Releases page
+    print("\n🆕 Generating Latest Releases page...")
+    latest_paddles = []
+    for p in paddles:
+        latest_year = None
+        for v in p.get('youtube_videos', []):
+            date = v.get('date', '')
+            if date:
+                try:
+                    y = int(date.split('-')[0])
+                    if latest_year is None or y > latest_year:
+                        latest_year = y
+                except:
+                    pass
+        if latest_year and latest_year >= 2026:
+            latest_paddles.append(p)
+    latest_paddles.sort(key=lambda x: max((int(v['date'].split('-')[0]) for v in x.get('youtube_videos', []) if v.get('date')), default=0), reverse=True)
+
+    generate_category_page(latest_paddles, '🆕 Latest Releases', 'latest-releases',
+        f'The newest paddles on the market — reviewed in 2026. Gen 4 foam cores, upgraded grit surfaces, and next-generation tech.')
+    print(f"   ✅ Latest Releases ({len(latest_paddles)} paddles) → pages/categories/latest-releases.html")
+
     print()
 
     # Generate reviewer pages
