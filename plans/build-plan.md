@@ -74,9 +74,7 @@ A data-driven static website that aggregates verified YouTube review videos, wri
 
 **Goal:** Add interactive comparison tool, "Best of" curated pages, related paddles, share buttons, standardized navigation, and prepare for SEO deployment.
 
-**Status:** Comparison tool ✅ DONE, YouTube thumbnails ✅ DONE, standardized 6-item navigation ✅ DONE, guide pages ✅ DONE, reviewer index ✅ DONE, Best Of pages ✅ DONE, guide index ✅ DONE.
-
-**Pending:** Related paddles (Task 5), Share buttons (Task 6), Best Of callouts on category pages (Task 3).
+**Status:** Comparison tool ✅ DONE, YouTube thumbnails ✅ DONE, standardized 6-item navigation ✅ DONE, guide pages ✅ DONE, reviewer index ✅ DONE, Best Of pages ✅ DONE, guide index ✅ DONE, Related paddles ✅ DONE, Share buttons ✅ DONE, Best Of callouts on category pages ✅ DONE.
 
 **Actions:**
 1. ✅ **Build Paddle Comparison Tool** — Users select 2–4 paddles, see side-by-side spec comparison. All data from `paddles.json`, runs in browser via JavaScript. URL-persisted state. Best-value highlighting.
