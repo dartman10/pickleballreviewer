@@ -843,31 +843,41 @@
       "description": "Balanced foam-core paddle with fiberglass layer for pop. One of the best full-foam options under $200.",
       "specs_source": "https://pickleballstudio.com/reviews/loco-review",
       "measured_specs": {
-        "swing_weight": 110,
-        "twist_weight": 7.34,
-        "spin_rpm": 2061,
-        "balance_point": "232 mm",
-        "static_weight": "8.2 oz",
-        "grip_size": "4.125\"",
-        "shape_dims": "Widebody",
-        "handle_length": "5.3\""
+        "swing_weight": 115.1,
+        "twist_weight": 6.65,
+        "spin_rpm": 2100,
+        "balance_point": "N/A",
+        "static_weight": "8.07 oz",
+        "grip_size": "N/A",
+        "shape_dims": "16.26\\\" x 7.72\\\"",
+        "handle_length": "5.51\\\"",
+        "kewcour": 0.423,
+        "firepower_score": 94
       },
       "youtube_videos": [
         {
-          "title": "Bread & Butter Loco Paddle Review: A Control Paddle With A Side of Pop",
+          "title": "Bread & Butter LOCO Review: FULL Test Results Before You Buy",
+          "channel": "JohnKew Pickleball",
+          "date": "2025-11-28",
+          "views": "N/A",
+          "duration": "10:49",
+          "url": "https://www.youtube.com/watch?v=dKrY5QBSw50"
+        },
+        {
+          "title": "Bread & Butter Loco Review: How Crazy is this Paddle?",
+          "channel": "JohnKew Pickleball",
+          "date": "2023-12-15",
+          "views": "N/A",
+          "duration": "10:21",
+          "url": "https://www.youtube.com/watch?v=OOCIyqdKHDE"
+        },
+        {
+          "title": "Bread & Butter Loco Widebody",
           "channel": "All Drive No Drop Pickleball",
-          "date": "2025",
+          "date": "2025-01-01",
           "views": "N/A",
           "duration": "N/A",
           "url": "https://www.youtube.com/watch?v=7K2NA-aFUgA"
-        },
-        {
-          "title": "Bread and Butter Loco Review: The Best Power Pickleball Paddle?",
-          "channel": "All Drive No Drop Pickleball",
-          "date": "2025",
-          "views": "N/A",
-          "duration": "N/A",
-          "url": "https://www.youtube.com/watch?v=pg-tJEGV7_k"
         },
         {
           "title": "I Tested 15 Power Paddles\u2026 This One Hits the Hardest",
@@ -875,15 +885,7 @@
           "date": "2026-04-17",
           "views": "N/A",
           "duration": "28:20",
-          "url": "https://www.youtube.com/watch?v=qFdAlcXEiDw"
-        },
-        {
-          "title": "Bread & Butter Loco 2 Review: Did They Fix Its Biggest Weakness?",
-          "channel": "JohnKew Pickleball",
-          "date": "2026-10-14",
-          "views": "N/A",
-          "duration": "12:09",
-          "url": "https://www.youtube.com/watch?v=ni8rUyRqTas"
+          "url": "https://www.youtube.com/watch?v=B_hieW516J8"
         }
       ],
       "written_reviews": [
@@ -912,35 +914,110 @@
             "6-month warranty (shorter than competitors)"
           ],
           "disclosure": "Paddle sent free. 4.70 DUPR rating. 400+ paddles tested since 2021. No sponsor influence."
+        },
+        {
+          "author": "The Kitchen",
+          "site": "The Kitchen Pickleball",
+          "url": "https://thekitchenpickle.com/paddle/bread-butter-loco/",
+          "quotes": [
+            "The Bread & Butter Loco series was one of the best paddles released in 2025, and the hybrid shape allows for a touch more control while maintaining high-end power.",
+            "At $199 it sits in the high price range, and it plays above that price with top-level full-foam power and a steady, consistent feel.",
+            "It hits nearly as hard as the Selkirk Boomstik while giving you more control.",
+            "Power is high, and the full-foam core keeps drops and resets steady. The 120 swing weight adds heft to drives, and the sweet spot is generous."
+          ],
+          "pros": [
+            "Top-level full-foam power",
+            "Steady, consistent feel",
+            "Generous sweet spot",
+            "Holds up to Boomstik power at $100 less",
+            "Gen 4 16mm foam core for durability"
+          ],
+          "cons": [
+            "High price at $199",
+            "Doesn't have the same pocketing as higher-rated foam paddles",
+            "Soft shots lack deep pocketing effect",
+            "High swing weight (120) slows hands",
+            "120 SW puts it heavier than 86% of tested paddles"
+          ],
+          "disclosure": "Tested by The Kitchen team. Independent testing. Affiliate links may earn commission."
+        },
+        {
+          "author": "John Kew",
+          "site": "JohnKew Pickleball",
+          "url": "https://www.johnkewpickleball.com/bbloco-review/bread-butter-locoreview",
+          "quotes": [
+            "The Loco is Bread & Butter's first full-foam paddle, and in my opinion, it bumps them up into the same conversation as the big performance brands like Selkirk, JOOLA, and Gearbox.",
+            "All three shapes scored in the high 80s and 90s, so they're all true power paddles.",
+            "KewCOR is 0.41-0.42 across shapes, putting the entire LOCO line solidly in the high-power category.",
+            "Performance-wise, the Loco competes with the Boomstik but costs over $100 less."
+          ],
+          "pros": [
+            "Elite power (KewCOR 0.41-0.42, 94 Firepower on hybrid)",
+            "Large, forgiving sweet spot",
+            "EPP center core with EVA perimeter for consistency",
+            "CFC layup adds stiffness and responsiveness",
+            "Thermofrmed for wider sweet spot and stiffer frame",
+            "Crisp, lively feel with fiberglass snap"
+          ],
+          "cons": [
+            "Stiff, slightly hollow feel not for everyone",
+            "Crisp pop can be unpredictable at first for reset control",
+            "Higher-level players (4.5+) get the most value",
+            "Can pop up on resets for players sensitive to pop",
+            "Elongated shape swings heaviest (121.4 SW)"
+          ],
+          "disclosure": "Bread & Butter sent me these paddles to test, with zero strings attached. No money changed hands; they did not see or influence this review before it went live."
         }
       ],
       "consensus_topics": [
         {
-          "topic": "Balance",
-          "consensus": "One of the most balanced foam paddles \u2014 good mix of power and control",
+          "topic": "Power level",
+          "consensus": "Elite high-power (Firepower 94, KewCOR 0.41-0.42), competes with Boomstik at $100 less",
           "sources": [
-            "Chris Olson"
+            "Chris Olson",
+            "John Kew",
+            "The Kitchen"
+          ]
+        },
+        {
+          "topic": "Value",
+          "consensus": "Plays above $199 price, competes with $300+ paddles",
+          "sources": [
+            "John Kew",
+            "The Kitchen"
           ]
         },
         {
           "topic": "Sweet spot",
-          "consensus": "Forgiving, large sweet spot",
+          "consensus": "Large and forgiving across all three shapes, generous on off-center hits",
           "sources": [
-            "Chris Olson"
+            "Chris Olson",
+            "John Kew",
+            "The Kitchen"
           ]
         },
         {
-          "topic": "Feel",
-          "consensus": "Firm, solid, connected \u2014 not mushy like older foam builds",
+          "topic": "Foam feel",
+          "consensus": "Crisp, lively, slightly hollow with fiberglass snap \u2014 not as pocketing as Honolulu J2NF",
           "sources": [
-            "Chris Olson"
+            "Chris Olson",
+            "John Kew"
           ]
         },
         {
-          "topic": "Fiberglass layer",
-          "consensus": "Adds pop and stiffness compared to pure foam",
+          "topic": "Pop control",
+          "consensus": "Steep adjustment for players sensitive to pop, especially on resets and midcourt shots",
           "sources": [
-            "Chris Olson"
+            "John Kew",
+            "The Kitchen"
+          ]
+        },
+        {
+          "topic": "Swing weight",
+          "consensus": "Elongated shape swings heaviest (121.4), hybrid is balanced at 115",
+          "sources": [
+            "John Kew",
+            "The Kitchen"
           ]
         }
       ],
@@ -971,7 +1048,10 @@
           "price": "$199",
           "code": ""
         }
-      ]
+      ],
+      "spin_rpm": 2100,
+      "swing_weight": 115.1,
+      "twist_weight": 6.65
     },
     {
       "id": "selkirk-boomstik-widebody",
