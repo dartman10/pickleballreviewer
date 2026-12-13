@@ -114,10 +114,13 @@ def generate_paddle_page(paddle):
             code_text = f' ({r.get("code","")})' if r.get('code') else ''
             retailer_links += f'<a href="{r["url"]}" class="retailer-link" target="_blank" rel="noopener">{r["name"]}{price_text and " — "+price_text}{code_text}</a>'
 
-    # Generate related paddle links
+    # Generate related paddle cards
     related_html = ''
     for rp in related:
-        related_html += f'<a href="{rp["id"]}.html" class="related-product-link">{rp["name"]} — {rp["price_range"]}</a>'
+        related_html += f'''<a href="{rp["id"]}.html" class="related-card">
+            <span class="related-card-name">{rp["name"]}</span>
+            <span class="related-card-meta">{rp["price_range"]} · {rp["category"].title()}</span>
+        </a>'''
 
     # Build specs table
     specs_html = ''
@@ -226,6 +229,12 @@ def generate_paddle_page(paddle):
                     </div>
 
                     {'<table class="specs-table"><thead><tr><th colspan="2">Key Specifications</th></tr></thead><tbody>' + specs_html + '</tbody></table>' if specs_html else ''}
+
+                    <div class="share-buttons">
+                        <a class="share-btn twitter" href="https://twitter.com/intent/tweet?text={paddle['name']}%20review%20%2D%20Verified%20pickleball%20paddle%20review%20with%20lab%2Dtested%20data&url=https://pickleballreviewer.com/pages/paddles/{paddle['id']}.html" target="_blank" rel="noopener" title="Share on X/Twitter">𝕏 Share on X</a>
+                        <a class="share-btn reddit" href="https://www.reddit.com/submit?url=https://pickleballreviewer.com/pages/paddles/{paddle['id']}.html&title={paddle['name']}%20Review%20%7C%20Pickleball%20Reviewer" target="_blank" rel="noopener" title="Share on Reddit">📮 Share on Reddit</a>
+                        <button class="share-btn copy" onclick="navigator.clipboard.writeText('https://pickleballreviewer.com/pages/paddles/{paddle['id']}.html');this.textContent='✅ Copied!';setTimeout(()=>this.textContent='📋 Copy Link',2000);" title="Copy link">📋 Copy Link</button>
+                    </div>
 
                     <div class="pros-cons-section">
                         <div>
@@ -419,6 +428,29 @@ def generate_category_page(paddle_list, category_name, category_slug, descriptio
         <section class="products-section">
             <div class="container">
                 <div class="products-grid">{paddle_cards}</div>
+            </div>
+        </section>
+
+        <section class="products-section" style="background: var(--bg-alt);">
+            <div class="container">
+                <h2>🏆 Best in this Category</h2>
+                <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">
+                    <a href="../best-of/best-power-pickleball-paddles.html" class="category-card">
+                        <span class="category-icon">💥</span>
+                        <h3>Best Power Paddles</h3>
+                        <p class="category-desc">Ranked by swing weight & firepower</p>
+                    </a>
+                    <a href="../best-of/best-spin-pickleball-paddle.html" class="category-card">
+                        <span class="category-icon">🌀</span>
+                        <h3>Best Spin Paddles</h3>
+                        <p class="category-desc">Ranked by measured spin RPM</p>
+                    </a>
+                    <a href="../best-of/best-value-pickleball-paddle.html" class="category-card">
+                        <span class="category-icon">📊</span>
+                        <h3>Best Value Paddles</h3>
+                        <p class="category-desc">Spin per dollar ranking</p>
+                    </a>
+                </div>
             </div>
         </section>
 
