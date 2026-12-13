@@ -13,12 +13,13 @@ def generate_categories_index():
     # Define all categories with icons, descriptions, and which field to filter on
     category_defs = [
         ('power', '💥', 'Power Paddles', 'Maximum pop and power for aggressive players'),
+        ('latest-releases', '🆕', 'Latest Releases', 'Newest paddles — reviewed in 2026'),
         ('elongated', '📏', 'Elongated Shape', 'Reach and leverage with an elongated face'),
         ('widebody', '🎯', 'Widebody Shape', 'Larger sweet spot and more stability'),
         ('hybrid', '⚖️', 'Hybrid Shape', 'Balance of power and control'),
         ('mpp', '🧊', 'MPP Foam Core', 'Softer, springy feel — closer to Luzz Pro 4 Inferno'),
         ('epp', '🔥', 'EPP Foam Core', 'Firmer, more connected feel'),
-        ('honeycomb', '🐝', 'Honeycomb Core', 'Advanced honeycomb honeycomb technology'),
+        ('honeycomb', '🐝', 'Honeycomb Core', 'Advanced honeycomb technology'),
         ('eva', '🥚', 'EVA Foam Core', 'Traditional EVA foam construction'),
         ('budget', '💰', 'Budget Picks', 'Top performance under $120'),
     ]
@@ -46,6 +47,17 @@ def generate_categories_index():
                 count += 1
             elif slug == 'budget' and p.get('price_max', 9999) <= 120:
                 count += 1
+            elif slug == 'latest-releases':
+                for v in p.get('youtube_videos', []):
+                    date = v.get('date', '')
+                    if date:
+                        try:
+                            y = int(date.split('-')[0])
+                            if y >= 2026:
+                                count += 1
+                                break
+                        except:
+                            pass
         category_cards += f'''<a href="{slug}.html" class="category-card">
             <span class="category-icon">{icon}</span>
             <h3>{name}</h3>

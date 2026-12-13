@@ -42,6 +42,7 @@ def generate_sitemap():
     # Category pages
     categories = [
         ("power", "Power Paddles"),
+        ("latest-releases", "Latest Releases"),
         ("elongated", "Elongated"),
         ("MPP", "MPP Foam"),
         ("EPP", "EPP Foam"),

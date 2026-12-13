@@ -171,6 +171,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pickleballreviewer.com/pages/categories/latest-releases.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pickleballreviewer.com/pages/categories/elongated.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
