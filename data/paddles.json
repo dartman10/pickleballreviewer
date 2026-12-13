@@ -2197,21 +2197,63 @@
             "Heavy swing weight (117)"
           ],
           "disclosure": "Play-tested on court. Independently measured specs. No sponsor influence."
+        },
+        {
+          "author": "John Kew",
+          "site": "JohnKew Pickleball",
+          "url": "https://www.johnkewpickleball.com/ronbus-ripple-v2-series-full-review",
+          "quotes": [
+            "The Ronbus Ripple V2 has officially entered the elite power paddle conversation, and it does so with swagger, technology, and a story of resilience.",
+            "These numbers place all three paddles firmly in the 'elite power' category \u2014 comparable to the likes of JOOLA IVs and PaddleTek Bantams.",
+            "These paddles play hot. From baseline drives to lightning-quick hand battles at the net, the Ripple V2 gives you tools to apply pressure.",
+            "Ronbus enters the elite power tier with the Ripple V2 \u2014 and they did it at the right time."
+          ],
+          "pros": [
+            "Elite-tier power comparable to JOOLA IVs and Bantam TKOs",
+            "Aggressive player focused design",
+            "USAP certified after PBCOR retooling",
+            "1,000-slap mechanical tests performed",
+            "Better forgiveness than Bantam TKO",
+            "Three shape options (R1.14, R2.14, R4.14)"
+          ],
+          "cons": [
+            "Midcourt resets take finesse \u2014 power can lead to pop-ups",
+            "Spin is good, not best-in-class",
+            "Long-term durability unproven (EVA foam)",
+            "Early durability issues reported on some EVA paddles",
+            "Limited long-term data"
+          ],
+          "disclosure": "Ronbus sent me these paddles to review with no strings attached. No payment, no pre-screening, no influence on my opinions."
         }
       ],
       "consensus_topics": [
         {
-          "topic": "Premium performance",
-          "consensus": "Strong power with excellent dampening for a premium price",
+          "topic": "Power level",
+          "consensus": "Elite-tier \u2014 comparable to JOOLA IVs and Paddletek Bantam TKOs",
           "sources": [
-            "Chris Olson"
+            "Chris Olson",
+            "John Kew"
           ]
         },
         {
-          "topic": "Hybrid sweet spot",
-          "consensus": "Large sweet spot with hybrid shape",
+          "topic": "Play style",
+          "consensus": "Aggressive power-first \u2014 best for baseline drives and hand battles, requires finesse for resets",
           "sources": [
-            "Chris Olson"
+            "John Kew"
+          ]
+        },
+        {
+          "topic": "Spin",
+          "consensus": "Good but not best-in-class \u2014 V2 toned down beta version's spin",
+          "sources": [
+            "John Kew"
+          ]
+        },
+        {
+          "topic": "Durability",
+          "consensus": "Unproven long-term \u2014 1,000-slap tests done but EVA foam durability is the big unknown",
+          "sources": [
+            "John Kew"
           ]
         }
       ],
@@ -3113,28 +3155,61 @@
             "Diamond Tough Grit slightly heavier feel"
           ],
           "disclosure": "All measurements taken in-house using standardized equipment. Independent testing, no brand payment."
+        },
+        {
+          "author": "John Kew",
+          "site": "JohnKew Pickleball",
+          "url": "https://www.johnkewpickleball.com/six-zero-coral-pro-review",
+          "quotes": [
+            "The Coral Pro isn't a completely new paddle. It's a better version of the Coral.",
+            "The enhanced Diamond Tough Grit generates elite spin, appears to retain that spin exceptionally well, and adds a little extra offensive capability.",
+            "My biggest takeaway is simple: The original Coral was an easy paddle to recommend. The Coral Pro is even easier. Especially for players who care about long-term spin retention."
+          ],
+          "pros": [
+            "More spin than original Coral",
+            "Elite spin retention (Tier 1 durability)",
+            "UPA-A approved (tougher regulation)",
+            "More offensive than original Coral",
+            "Balanced, approachable personality",
+            "Diamond Tough Grit surface for longevity"
+          ],
+          "cons": [
+            "Premium price point",
+            "Slightly more offensive than ideal for pure control players",
+            "Minor changes from original \u2014 not a full redesign"
+          ],
+          "disclosure": "Independent, lab-tested, no pay-to-play."
         }
       ],
       "consensus_topics": [
         {
-          "topic": "Sweet spot forgiveness",
-          "consensus": "6.79 twist weight \u2014 78th percentile, best in Coral Pro series",
+          "topic": "Spin performance",
+          "consensus": "Elite spin \u2014 enhanced Diamond Tough Grit generates high RPM with elite retention",
           "sources": [
-            "Braydon Unsicker"
+            "Pickleball Effect",
+            "John Kew"
           ]
         },
         {
-          "topic": "Spin durability",
-          "consensus": "Diamond Tough Grit Tier 1 \u2014 95% retention, among best tested",
+          "topic": "Durability",
+          "consensus": "Tier 1 spin durability \u2014 Diamond Tough Grit outperforms standard grits significantly",
           "sources": [
-            "Braydon Unsicker"
+            "John Kew"
           ]
         },
         {
-          "topic": "All-court balance",
-          "consensus": "Best all-around shape \u2014 forgiving, spin-heavy, controllable",
+          "topic": "Balance",
+          "consensus": "More offensive than original Coral but maintains approachable personality",
           "sources": [
-            "Braydon Unsicker"
+            "Pickleball Effect",
+            "John Kew"
+          ]
+        },
+        {
+          "topic": "Best for",
+          "consensus": "Players who care about long-term spin retention above all else",
+          "sources": [
+            "John Kew"
           ]
         }
       ],
@@ -4074,6 +4149,162 @@
           "name": "Pickleball Warehouse",
           "url": "https://pickleballwarehouse.com/selkirk-boomstik-elongated",
           "price": "$333.00"
+        }
+      ]
+    },
+    {
+      "id": "selkirk-slk-era-elongated",
+      "name": "Selkirk SLK ERA Elongated",
+      "brand": "Selkirk",
+      "category": "power",
+      "shape": "elongated",
+      "foam_type": "PP",
+      "price_range": "$200",
+      "price_min": 200,
+      "price_max": 200,
+      "description": "Gen 3 foam-injected power paddle with EVA foam wrap, carbon fiber edge strip, and tri-layer face. Big power and big sweet spot at a sub-$200 price.",
+      "specs_source": "https://pickleballstudio.com/reviews/selkirk-era-power-review",
+      "measured_specs": {
+        "swing_weight": 119,
+        "twist_weight": 6.35,
+        "spin_rpm": 2180,
+        "balance_point": "237 mm",
+        "static_weight": "8.3 oz",
+        "grip_size": "4.125\\\"",
+        "shape_dims": "16.5\\\" x 7.5\\\"",
+        "handle_length": "5.8\\\"",
+        "kewcour": 0.492,
+        "firepower_score": 92
+      },
+      "spin_rpm": 2180,
+      "swing_weight": 119,
+      "twist_weight": 6.35,
+      "spin_durability": 2,
+      "youtube_videos": [
+        {
+          "title": "NEW Selkirk SLK ERA Power Paddle Review - Detailed Breakdown & Analysis",
+          "channel": "JohnKew Pickleball",
+          "date": "2025-06-19",
+          "views": "N/A",
+          "duration": "13:41",
+          "url": "https://www.youtube.com/watch?v=TasRbc9RWVQ"
+        },
+        {
+          "title": "Selkirk SLK ERA Power Review: A Power Paddle That...",
+          "channel": "All Drive No Drop Pickleball",
+          "date": "2025-06-20",
+          "views": "N/A",
+          "duration": "9:12",
+          "url": "https://www.youtube.com/watch?v=9Y1GghpY2WA"
+        }
+      ],
+      "written_reviews": [
+        {
+          "author": "John Kew",
+          "site": "JohnKew Pickleball",
+          "url": "https://www.johnkewpickleball.com/selkirk-era-review",
+          "quotes": [
+            "This might be Selkirk's best paddle yet.",
+            "These results firmly place the SLK ERA in the power paddle category, but still close to that all-court boundary.",
+            "These are easily the best-playing paddles in Selkirk's entire lineup, especially if you like pop.",
+            "Selkirk has finally released a Gen 3 paddle that lives up to the hype \u2014 and doesn't cost $250+."
+          ],
+          "pros": [
+            "Big power and big sweet spot",
+            "Gen 3 foam-injected core for consistency",
+            "EVA foam wrap dampens vibration, enhances comfort",
+            "Carbon fiber edge strip adds twist weight",
+            "Durable \u2014 Selkirk uses CT scans to test core crush",
+            "Mod-friendly with internal weights already installed",
+            "1 year warranty (twice the industry standard)"
+          ],
+          "cons": [
+            "Loud \u2014 satisfying crack sound, but not for everyone",
+            "Takes adjustment if coming from softer paddle",
+            "Handle is a bit skinny (4.125\\\" circumference)",
+            "May be poppy for midcourt resets",
+            "Power paddle with some adjustment period"
+          ],
+          "disclosure": "Selkirk sent the paddles for testing, but this review is fully independent. If you buy through my link, you'll get a $30 gift card, and I earn a small commission."
+        },
+        {
+          "author": "Chris Olson",
+          "site": "Pickleball Studio",
+          "url": "https://pickleballstudio.com/reviews/selkirk-era-power-review",
+          "quotes": [
+            "The SLK ERA is Selkirk's first serious entry into the Gen 3 power paddle space.",
+            "Both the elongated and widebody models offer impressive balance between power and control, with premium construction at a competitive $200 price point."
+          ],
+          "pros": [
+            "Solid spin and surprising pop",
+            "Generous sweet spot for Gen 3",
+            "Competitive $200 price",
+            "Premium construction with foam-injected core"
+          ],
+          "cons": [
+            "First serious Gen 3 attempt from SLK line",
+            "Limited review data available"
+          ],
+          "disclosure": "Independent testing. No sponsor influence."
+        }
+      ],
+      "consensus_topics": [
+        {
+          "topic": "Power level",
+          "consensus": "Upper 70th percentile \u2014 power paddle close to all-court boundary",
+          "sources": [
+            "John Kew",
+            "Chris Olson"
+          ]
+        },
+        {
+          "topic": "Sweet spot",
+          "consensus": "Massive and forgiving \u2014 best sweet spot in Selkirk's lineup",
+          "sources": [
+            "John Kew",
+            "Chris Olson"
+          ]
+        },
+        {
+          "topic": "Durability",
+          "consensus": "Strong \u2014 Selkirk uses CT scans to test core crush, 1-year warranty",
+          "sources": [
+            "John Kew"
+          ]
+        },
+        {
+          "topic": "Loudness",
+          "consensus": "Loud, satisfying crack \u2014 takes adjustment for players coming from softer paddles",
+          "sources": [
+            "John Kew"
+          ]
+        }
+      ],
+      "best_for": [
+        "power",
+        "elongated",
+        "gen3",
+        "aggressive",
+        "mid-range"
+      ],
+      "tags": [
+        "foam-injected",
+        "elongated",
+        "power",
+        "selkirk",
+        "gen3",
+        "mod-friendly"
+      ],
+      "retailers": [
+        {
+          "name": "Selkirk",
+          "url": "https://www.selkirksport.com/collections/slk-era",
+          "price": "$200.00"
+        },
+        {
+          "name": "Pickleball Studio",
+          "url": "https://pickleballstudio.com/reviews/selkirk-era-power-review",
+          "price": "Check site"
         }
       ]
     }
