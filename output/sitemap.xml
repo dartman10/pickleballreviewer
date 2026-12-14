@@ -6,67 +6,7 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/enhance-mpp-turbo.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/enhance-epp-turbo.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/luzz-pro-4-inferno.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-power-air-invicta.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/spartus-spitfire.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/bread-butter-loco.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-boomstik-widebody.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/vatic-pro-prism-flash-16mm.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/11six24-hurache-x-power-2-elongated.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/spartus-p1-hybrid.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/gearbox-gx2-power-hybrid.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/holbrook-fuze-elongated-16mm.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/crbn-3x-16mm.html</loc>
+    <loc>https://pickleballreviewer.com/pages/paddles/rpm-jade-elongated-16mm.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -76,12 +16,117 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/luzz-inferno-2-m1.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/spartus-spitfire.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-boomstik-elongated.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/11six24-ultre-jelly-bean-2.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/luzz-pro-4-inferno.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-omni-elongated.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/enhance-mpp-turbo.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/bread-butter-loco.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/11six24-hurache-x-power-2-elongated.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/holbrook-fuze-elongated-16mm.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/enhance-epp-turbo.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/vatic-pro-prism-flash-16mm.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/rpm-friction-pro-v2.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/crbn-3x-16mm.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/adidas-metalbone-lp-s.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-boomstik-widebody.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-slk-era-elongated.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pickleballreviewer.com/pages/paddles/ronbus-ripple-r4-14-v2.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-luxx-control-air-invikta.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/gearbox-gx2-power-hybrid.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pickleballreviewer.com/pages/paddles/crbn-1x-14mm.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-power-air-invicta.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pickleballreviewer.com/pages/paddles/spartus-p1-hybrid.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -92,16 +137,6 @@
   </url>
   <url>
     <loc>https://pickleballreviewer.com/pages/paddles/volair-cmd-hybrid.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/rpm-jade-elongated-16mm.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/rpm-friction-pro-v2.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -122,41 +157,6 @@
   </url>
   <url>
     <loc>https://pickleballreviewer.com/pages/paddles/ronbus-tenon-r3-16.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-luxx-control-air-invikta.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-omni-elongated.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/11six24-ultre-jelly-bean-2.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/luzz-inferno-2-m1.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/adidas-metalbone-lp-s.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-boomstik-elongated.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pickleballreviewer.com/pages/paddles/selkirk-slk-era-elongated.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
