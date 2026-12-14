@@ -39,7 +39,7 @@ pickleball-review-hub/
 │   ├── add-paddle-review-workflow.md   ← How to add a new paddle
 │   ├── brand-websites.md                 ← Brand URLs and data sources
 │   ├── dns-settings.md                   ← DNS/domain configuration
-│   └── add-paddle-review.md              ← Paddle review workflow
+│   └── add-paddle-review-workflow.md     ← Paddle review workflow
 ├── output/                        ← Generated HTML (git-committed, auto-deployed to Vercel)
 │   ├── index.html                 ← Homepage
 │   ├── sitemap.xml

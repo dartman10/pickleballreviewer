@@ -228,16 +228,16 @@ Run these checks before every `build.py` run:
 
 ---
 
-### Current State (as of 2026-10-31)
+### Current State (as of 2026-12-13)
 
 ### Data
-- **27 paddles** with verified content
-- **44+ YouTube videos** across all paddles (from Pickleball Studio, John Kew, The Kitchen, Pickleball Effect, PickleTip)
-- **35+ written reviews** from 4 verified creators
-- **39+ retailer links** (Affiliates: Pickleball Studio, Pickleball Warehouse, 11six24, 11six24, etc.)
-- **64+ consensus topics** across 27 paddles (all sources verified)
+- **31 paddles** with verified content
+- **69 YouTube videos** across all paddles (from Pickleball Studio, John Kew, The Kitchen)
+- **57 written reviews** from 3 verified creators (Pickleball Studio, John Kew, The Kitchen)
+- **39+ retailer links** (Affiliates: Pickleball Studio, Pickleball Warehouse, 11six24, etc.)
+- **64+ consensus topics** across 31 paddles (all sources verified)
 - **5 guides** (How to Choose, MPP vs EPP, Budget Guide, Elongated vs Widebody, Spin Rankings)
-- **7+ category pages** (Power, Elongated, Widebody, Hybrid, MPP Foam, EPP Foam, Honeycomb, EVA, Budget)
+- **9+ category pages** (Power, Elongated, Widebody, Hybrid, MPP Foam, EPP Foam, Honeycomb, EVA, Budget, Latest Releases)
 - **4 reviewer pages** (Pickleball Studio, John Kew, The Kitchen, Pickleball Effect)
 - **Interactive Comparison Tool** (compare?with=... URL-based)
 - **Constant nav** (All Paddles, Categories, Guides, Best Of, Reviewers, Compare) on all 6 page types
@@ -277,7 +277,7 @@ Run these checks before every `build.py` run:
 
 | File | Purpose |
 |------|---------|
-| `data/paddles.json` | All paddle data — the single source of truth (27 paddles) |
+| `data/paddles.json` | All paddle data — the single source of truth (31 paddles) |
 | `data/guides.json` | Guide content (3 guides) |
 | `build.py` | Generates all HTML pages from JSON (paddles, categories, reviewers, guides, compare) |
 | `css/style.css` | Responsive styles (grid, cards, nav, comparison table) |
@@ -290,22 +290,22 @@ Run these checks before every `build.py` run:
 | `plans/week1-tasks.md` | Week 1 atomic task tracker |
 | `plans/week2-tasks.md` | Week 2 feature task tracker |
 | `plans/project-reference.md` | This file — architecture, schema, state |
-| `output/` | Generated site — deployable directory (57 pages: 27 paddle + 7 shape + 4 foam + 5 guide + 4 best-of + compare + homepage + 2 legal) |
+| `output/` | Generated site — deployable directory (64 pages: 31 paddle + 11 category + 6 guide + 5 best-of + 5 reviewer + compare + homepage + 2 legal) |
 
 ---
 
 ## Next Steps
 
 - [x] Deploy to Vercel at https://pickleballreviewer.com
-- [x] Add Google Analytics 4 — G-6EL1LX9CG6 on all 57 pages
+- [x] Add Google Analytics 4 — G-6EL1LX9CG6 on all 64 pages
 - [x] Add structured data (Organization, Website) for SEO
-- [x] Expand paddle dataset — 27 paddles, on track for 50+
+- [x] Expand paddle dataset — 31 paddles, on track for 50+
 - [x] Add "Best Of" curated pages — 4 ranking pages live
 - [x] Create affiliate disclosure page — live
-- [x] Set up Sitemap.xml and robots.txt — 52 URLs
+- [x] Set up Sitemap.xml and robots.txt — 57 URLs
+- [x] Auto-related paddles section on each paddle page ✅ Done
+- [x] Paddle share buttons ✅ Done
 - [ ] Submit sitemap to Google Search Console
 - [ ] Submit sitemap to Bing Webmaster Tools
 - [ ] Add Google Analytics to Google Search Console
-- [ ] Add 10+ more paddles (Luzz Pro 4 Inferno, Boomstik Elongated, etc.)
-- [ ] Auto-related paddles section on each paddle page (estimated 2h)
-- [ ] Paddle share buttons (estimated 2h)
+- [ ] Add 10+ more paddles (control/all-court category)

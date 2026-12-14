@@ -21,6 +21,7 @@
 | Honolulu | https://808pickle.com | J2NF, and more |
 | Six Zero | https://us.sixzeropickleball.com/collections/all | Coral Pro, Coral, Black Opal, Black Diamond, Quartz |
 | Gearbox | https://gearboxsports.com/pickleball_en/ | GX2, GB1 balls |
+| Adidas | https://www.adidas.com/us/pickleball | Metalbone LP, and more |
 
 ## Verification Checklist for New Paddles
 
@@ -31,12 +32,12 @@ When adding a new paddle review, follow this process:
 3. **Cross-check specs:**
    - Shape (elongated / widebody / hybrid)
    - Core thickness (14mm / 16mm)
-   - Core material (MPP / EPP / honeycomb)
+   - Core material (MPP / EPP / honeycomb / EVA / PP)
 4. **Check the 3 verified data sources:**
    - [Pickleball Studio](https://pickleballstudio.com/paddles/) — measured specs
    - [John Kew](https://johnkewpickleball.com/) — measured specs + written review
    - [The Kitchen](https://thekitchenpickle.com/) — written review + analysis
-5. **If a paddle is NOT in Pickleball Studio or paddlespecs.com:**
+5. **If a paddle is NOT in the 3 verified sources:**
    - Use John Kew measured specs (preferred)
    - Use manufacturer listed specs as fallback
    - Mark `specs_source` with the verified URL

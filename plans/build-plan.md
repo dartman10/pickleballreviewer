@@ -4,7 +4,7 @@
 
 A data-driven static website that aggregates verified YouTube review videos, written review quotes, and cross-reviewer consensus for pickleball paddles. Built from structured JSON data with automated HTML generation.
 
-**Current state:** 28 paddles complete, 4 verified reviewers (Pickleball Studio: 16, The Kitchen: 11, John Kew: 4, Pickleball Effect: 8). 57 pages generated, comparison tool, Best Of rankings, guide pages, reviewer index — all complete. 932+ internal links, 0 broken. **LIVE at https://pickleballreviewer.com** (custom domain). GitHub: https://github.com/dartman10/pickleballreviewer
+**Current state:** 31 paddles complete, 3 verified reviewers (Pickleball Studio, John Kew, The Kitchen) + Pickleball Effect as supplementary source. 64 HTML files generated, comparison tool, Best Of rankings, guide pages, reviewer index — all complete. **LIVE at https://pickleballreviewer.com** (custom domain). GitHub: https://github.com/dartman10/pickleballreviewer
 
 ---
 
@@ -64,7 +64,7 @@ A data-driven static website that aggregates verified YouTube review videos, wri
 - Consensus topics where available (1+ reviewers agree)
 - Retailer links with prices
 
-**Data stats:** 44+ YouTube videos, 35+ written reviews, 39+ retailer links, 64+ consensus topics across 28 paddles. 4 verified reviewers: Pickleball Studio (16 paddles), The Kitchen (11), John Kew (4), Pickleball Effect (8).
+**Data stats:** 69 YouTube videos, 57 written reviews, 39+ retailer links, 64+ consensus topics across 31 paddles. 3 verified reviewers: Pickleball Studio, John Kew, The Kitchen. Pickleball Effect as supplementary.
 
 **Quality gate:** Run `python3 scripts/verify-site-data.py` — must pass with 0 errors. ✅
 
@@ -85,7 +85,7 @@ A data-driven static website that aggregates verified YouTube review videos, wri
 6. ✅ **Add navigation link** for "Compare" in main nav bar.
 7. ✅ **Reviewer index page** — Dynamically generated with accurate paddle counts (unique per reviewer). All reviewer detail pages generated.
 8. ✅ **YouTube video thumbnails** — Auto-extracted from YouTube URLs, lazy-loaded, alt-texted.
-9. 🟡 **Add "Best Of" callout links on category pages** — Task 3 in week2-tasks.md.
+9. ✅ **Add "Best Of" callout links on category pages** — Task 3 in week2-tasks.md.
 
 **Reviewer index page structure:**
 ```
@@ -111,14 +111,9 @@ A data-driven static website that aggregates verified YouTube review videos, wri
 
 **Goal:** Write actual guide pages to capture long-tail search traffic.
 
-**Guides completed:** 3/5 (how-to-choose, mpp-vs-epp, budget-under-120)
+**Guides completed:** 5/5 (how-to-choose, mpp-vs-epp, budget-under-120, elongated-vs-widebody, spin-rankings)
 
-**Guides still to write:**
-
-| Guide | Target Keyword | Angle | Format |
-|-------|---------------|-------|--------|
-| Elongated vs Widebody Shape | "elongated vs widebody pickleball paddle" | Reach vs power trade-off explained | 600–1000 words |
-| Spin Rankings Comparison | "pickleball paddle spin ranking" | Pull spin RPM data from Pickleball Studio/John Kew | 500–800 words |
+**All guides written.**
 
 **Guide writing rules:**
 - No ASR transcripts — only verified written content
@@ -133,15 +128,15 @@ A data-driven static website that aggregates verified YouTube review videos, wri
 **Goal:** Production readiness — SEO optimization, analytics, legal pages.
 
 **Completed:**
-1. ✅ **Sitemap.xml** — Auto-generated from `paddles.json` + all page slugs. 52 URLs, written to `output/sitemap.xml`.
+1. ✅ **Sitemap.xml** — Auto-generated from `paddles.json` + all page slugs. 57 URLs, written to `output/sitemap.xml`.
 2. ✅ **robots.txt** — Allow all crawlers, reference sitemap.xml. Written to `output/robots.txt`.
-3. ✅ **Open Graph tags** — Every page (57 total) has og:title, og:description, og:type, og:url, og:image.
-4. ✅ **Google Analytics 4** — GA4 script on all 57 pages. Measurement ID: G-6EL1LX9CG6. Replaced placeholder.
+3. ✅ **Open Graph tags** — Every page (64 total) has og:title, og:description, og:type, og:url, og:image.
+4. ✅ **Google Analytics 4** — GA4 script on all 64 pages. Measurement ID: G-6EL1LX9CG6. Replaced placeholder.
 5. ✅ **Privacy Policy page** — Complete policy covering data collection, analytics, third-party links, cookies, children's privacy. Written to `output/privacy.html`.
 6. ✅ **Affiliate Disclosure page** — FTC-compliant disclosure covering affiliate relationships, objectivity commitment, transparency. Written to `output/affiliate-disclosure.html`.
 7. ✅ **404 page** — Custom styled error page with site navigation and Privacy/Affiliate links. Written to `output/404.html`.
-8. ✅ **Footer links** — Privacy and Affiliate Disclosure linked on all 57 pages with correct relative paths per page depth.
-9. ✅ **Homepage stats updated** — 27 paddles, 7+ categories, 4 reviewers, $70 starting price.
+8. ✅ **Footer links** — Privacy and Affiliate Disclosure linked on all 64 pages with correct relative paths per page depth.
+9. ✅ **Homepage stats updated** — 31 paddles, 9+ categories, 3+ reviewers, $70 starting price.
 10. ✅ **Legal page nav** — Privacy and Affiliate Disclosure pages have full navigation and consistent footer links.
 
 **Deploy notes:**
@@ -150,7 +145,7 @@ A data-driven static website that aggregates verified YouTube review videos, wri
 - ✅ GitHub repo: https://github.com/dartman10/pickleballreviewer
 - ✅ GA4 measurement ID G-6EL1LX9CG6 installed on all pages (no longer placeholder)
 - ✅ Submit `sitemap.xml` to Google Search Console and Bing Webmaster Tools
-- ✅ OG image: `output/og-image.png` generated and linked on all 57 pages
+- ✅ OG image: `output/og-image.png` generated and linked on all 64 pages
 
 ---
 
@@ -184,7 +179,7 @@ A data-driven static website that aggregates verified YouTube review videos, wri
 **Goal:** Go live and capture initial traffic.
 
 **Actions:**
-1. ✅ Deployed to Vercel at https://pickleballreviewer.vercel.app
+1. ✅ Deployed to Vercel at https://pickleballreviewer.com (custom domain)
 2. ✅ GitHub repo created: https://github.com/dartman10/pickleballreviewer
 3. ⏳ Submit sitemap to Google Search Console (todo — needs GA4 ID first)
 4. ⏳ Submit sitemap to Bing Webmaster Tools
@@ -200,7 +195,7 @@ A data-driven static website that aggregates verified YouTube review videos, wri
 
 These are optional improvements that add meaningful value with relatively low effort. Each includes the effort estimate, where it fits in the plan, and the specific change needed.
 
-### 1. Auto-Related Paddles (Effort: 2 hours) 🟡 PENDING
+### 1. Auto-Related Paddles (Effort: 2 hours) ✅ DONE
 
 **Why:** Currently `build.py` doesn't link paddles together. With 23 paddles in the dataset, internal linking is the easiest time to add. Improves SEO, keeps users on site longer, and makes the site feel like a real resource rather than a list of isolated pages.
 
@@ -237,7 +232,7 @@ These are optional improvements that add meaningful value with relatively low ef
 
 ---
 
-### 4. Paddle Page "Share" Buttons (Effort: 2 hours) 🟡 PENDING
+### 4. Paddle Page "Share" Buttons (Effort: 2 hours) ✅ DONE
 
 **Why:** Launch strategy (Week 5) says to share in pickleball communities (Reddit r/pickleball, Facebook groups, Discord servers). Paddle pages don't currently have share buttons, making each share a manual URL copy-paste. Share buttons increase launch traffic and make social sharing frictionless.
 
@@ -253,7 +248,7 @@ These are optional improvements that add meaningful value with relatively low ef
 
 ### 5. Add Authority Paddles (Effort: 4-6 hours)
 
-**Why:** Our current set is heavily skewed toward power paddles (21 of 27). Only elongated, hybrid, and power categories exist. The most common comparison search queries are "Luzz Pro 4 Inferno review" and "Spartus Spitfire vs Luzz Pro 4 Inferno" — if we can add the Luzz Pro 4 Inferno, it would be the single highest-impact paddle for SEO and content authority.
+**Why:** Our current set is heavily skewed toward power paddles (29 of 31). Only elongated, hybrid, and power categories exist. The most common comparison search queries are "Luzz Pro 4 Inferno review" and "Spartus Spitfire vs Luzz Pro 4 Inferno" — if we can add the Luzz Pro 4 Inferno, it would be the single highest-impact paddle for SEO and content authority.
 
 **Recommended additions:**
 
@@ -263,9 +258,9 @@ These are optional improvements that add meaningful value with relatively low ef
 || Selkirk Boomstik Elongated | Medium | Different shape version of an already-covered paddle. Captures elongated shape queries. |
 || CRBN 3X vs Luzz Pro 4 Inferno guide | Medium | Head-to-head guide page (uses existing data from both paddles). |
 
-**Current dataset composition (27 paddles):** 21 power, 6 control/all-court. Added since original 23: Selkirk OMNI Elongated, RPM Friction Pro V2, 11six24 Ultre Jelly Bean 2. Next targets: Luzz Pro 4 Inferno, Boomstik Elongated, Engage Axiom Elongated (already in dataset), RPM Friction Pro V2 (already in dataset).
+**Current dataset composition (31 paddles):** 29 power, 2 control. Added since original 23: Selkirk OMNI Elongated, RPM Friction Pro V2, 11six24 Ultre Jelly Bean 2, Selkirk Boomstik Elongated, Selkirk SLK ERA Elongated, Adidas Metalbone LP S, Luzz Inferno2 M1. Next targets: Control/all-court paddles.
 
-**Data gathering note:** Luzz Pro 4 Inferno may not have measured specs in Pickleball Studio or paddlespecs.com (consistent with the same pattern that caused Joovy Spin / Gamma Raptor skips). If no measured specs exist, the Verified-Only Rule says to use `[REDACTED]` for missing measurements and rely on written reviews + YouTube videos only.
+**Data gathering note:** Luzz Pro 4 Inferno may not have measured specs in Pickleball Studio or John Kew (consistent with the same pattern that caused Joovy Spin / Gamma Raptor skips). If no measured specs exist, the Verified-Only Rule says to use `[REDACTED]` for missing measurements and rely on written reviews + YouTube videos only.
 
 **Where in plan:** After Week 5 launch — "Phase 3" content expansion based on what search queries drive traffic.
 
@@ -280,8 +275,8 @@ These are optional improvements that add meaningful value with relatively low ef
 | Enhancement | Effort | Impact | Recommendation |
 |-------------|--------|--------|----------------|
 | YouTube thumbnails | 1h | High | ✅ DONE — Week 2, trivial code change |
-| Related paddles | 2h | High | 🟡 PENDING — Week 2, leverages existing data |
-| Share buttons | 2h | Medium | 🟡 PENDING — Week 2, needed for launch |
+| Related paddles | 2h | High | ✅ DONE — Week 2, leverages existing data |
+| Share buttons | 2h | Medium | ✅ DONE — Week 2, needed for launch |
 | AggregateRating schema | 2h | Medium | Do after — Week 4, SEO polish |
 | Authority paddles | 4-6h | High | Do after — Week 5+, based on search data |
 
@@ -558,12 +553,12 @@ scripts/verify-site-data.py  — already validates paddle data structure
 ## Success Metrics
 
 ### Month 1 (Launch)
-- [x] 27 paddle pages live
+- [x] 31 paddle pages live
 - [x] 5 guide pages live
 - [x] Reviewer index page live
 - [x] Best Of index + 4 ranking pages live
-- [x] 7+ categories populated (3+ paddles each)
-- [x] Standardized 6-item navigation on all 57 pages
+- [x] 9+ categories populated (3+ paddles each)
+- [x] Standardized 6-item navigation on all 64 pages
 - [x] Comparison tool live at /pages/compare.html
 - [x] YouTube thumbnails on all paddle pages
 - [x] Site deployed to https://pickleballreviewer.com (custom domain)
@@ -573,11 +568,11 @@ scripts/verify-site-data.py  — already validates paddle data structure
 ### Month 3
 - [ ] 1,000+ organic visits/month
 - [ ] Top 3 ranking for at least 5 long-tail keywords
-- [ ] 10+ paddle reviews (3+ sources per popular paddle) — currently 35+ reviews across 27 paddles (avg 1.3 sources)
+- [ ] 10+ paddle reviews (3+ sources per popular paddle) — currently 57 reviews across 31 paddles (avg 1.8 sources)
 - [ ] 5+ guides ranking on page 1
 
 ### Month 6
 - [ ] 5,000+ organic visits/month
 - [ ] Revenue from affiliate links (projected $200–$500/mo — based on industry benchmarks for niche affiliate sites)
-- [ ] 50+ paddle pages with verified data — currently 27, on track
+- [ ] 50+ paddle pages with verified data — currently 31, on track
 - [ ] Featured in pickleball community discussions

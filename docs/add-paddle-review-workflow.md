@@ -66,7 +66,7 @@ Use this JSON structure in `data/paddles.json`. **Critical format rules:**
     "certifications": "USAP",
     "year_released": 2026,
     "generation": "Gen 4",
-    "category": "All-Court",
+    "category": "power",
     "foam_type": "MPP",
     "description": "1-2 sentence description from verified data",
     "measured_specs": {
@@ -113,7 +113,7 @@ Use this JSON structure in `data/paddles.json`. **Critical format rules:**
 
 **Critical format rules (build.py depends on these):**
 - `measured_specs` keys must be plain numbers, NOT dicts: `"spin_rpm": 2022` ✅, `"spin": {"value": 2022}` ❌
-- `foam_type` must be one of: `MPP`, `EPP`, `honeycomb`, `EVA`
+- `foam_type` must be one of: `MPP`, `EPP`, `honeycomb`, `EVA`, `PP`
 - `spin_durability` is integer 1-4 (Tier 1 = most durable)
 - `youtube_videos` URL must be real youtube.com/watch?v=ID URL (not placeholder)
 - `written_reviews` uses `quotes` (plural array), NOT `quote` (singular string)
