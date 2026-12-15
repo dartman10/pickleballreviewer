@@ -181,7 +181,7 @@ A data-driven static website that aggregates verified YouTube review videos, wri
 **Actions:**
 1. ✅ Deployed to Vercel at https://pickleballreviewer.com (custom domain)
 2. ✅ GitHub repo created: https://github.com/dartman10/pickleballreviewer
-3. ⏳ Submit sitemap to Google Search Console (todo — needs GA4 ID first)
+3. ✅ Submit sitemap to Google Search Console (done — verified in console)
 4. ⏳ Submit sitemap to Bing Webmaster Tools
 5. ⏳ Share in pickleball communities (Reddit r/pickleball, pickleball Facebook groups) — follow each community's rules about self-promotion
 6. ⏳ Monitor analytics for first 2 weeks
