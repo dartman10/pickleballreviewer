@@ -346,8 +346,8 @@ def generate_category_page(paddle_list, category_name, category_slug, descriptio
         ('power', '💥', 'Power Paddles', 'Maximum pop and power for aggressive players'),
         ('latest-releases', '🆕', 'Latest Releases', 'Newest paddles — reviewed in 2026'),
         ('elongated', '📏', 'Elongated Shape', 'Reach and leverage with an elongated face'),
-        ('MPP', '🧊', 'MPP Foam Core', 'Softer, springy feel — closer to Luzz Pro 4 Inferno'),
-        ('EPP', '🔥', 'EPP Foam Core', 'Firmer, more connected feel'),
+        ('mpp', '🧊', 'MPP Foam Core', 'Softer, springy feel — closer to Luzz Pro 4 Inferno'),
+        ('epp', '🔥', 'EPP Foam Core', 'Firmer, more connected feel'),
         ('budget', '💰', 'Budget Picks', 'Top performance without breaking the bank'),
     ]
 
@@ -356,8 +356,8 @@ def generate_category_page(paddle_list, category_name, category_slug, descriptio
         if slug != category_slug:
             count = sum(1 for p in paddles if slug == 'power' and p['category'] == 'power'
                        or slug == 'elongated' and p['shape'] == 'elongated'
-                       or slug == 'MPP' and p['foam_type'] == 'MPP'
-                       or slug == 'EPP' and p['foam_type'] == 'EPP'
+                       or slug == 'mpp' and p['foam_type'] == 'MPP'
+                       or slug == 'epp' and p['foam_type'] == 'EPP'
                        or slug == 'latest-releases' and any(int(v.get('date', '0000').split('-')[0]) >= 2026 for v in p.get('youtube_videos', []))
                        or slug == 'budget' and p.get('price_max', 9999) <= 120)
             category_links += f'''<a href="{slug}.html" class="category-card">

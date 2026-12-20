@@ -44,8 +44,8 @@ def generate_sitemap():
         ("power", "Power Paddles"),
         ("latest-releases", "Latest Releases"),
         ("elongated", "Elongated"),
-        ("MPP", "MPP Foam"),
-        ("EPP", "EPP Foam"),
+        ("mpp", "MPP Foam"),
+        ("epp", "EPP Foam"),
         ("budget", "Budget"),
         ("hybrid", "Hybrid"),
     ]
