@@ -4307,6 +4307,243 @@
           "code": ""
         }
       ]
+    },
+    {
+      "id": "neonic-neogrit-flx-frost",
+      "name": "Neonic NeoGrit FLX Frost",
+      "brand": "Neonic",
+      "category": "power",
+      "shape": "hybrid",
+      "foam_type": "EPP",
+      "price_range": "$110",
+      "price_min": 110,
+      "price_max": 110,
+      "description": "Gen-4 full-foam hybrid with NeoGrit surface. Elite spin (2,454 RPM) and Power-category firepower (KewCOR 0.424) in a soft-feeling, forgiving paddle.",
+      "specs_source": "https://www.johnkewpickleball.com/neonic-neogrit-flx-review",
+      "measured_specs": {
+        "swing_weight": 107.7,
+        "twist_weight": 6.52,
+        "spin_rpm": 2454,
+        "balance_point": "237 mm",
+        "static_weight": "7.6 oz",
+        "shape_dims": "16.2 x 7.8",
+        "handle_length": "5.5\"",
+        "kewcor": 0.424,
+        "firepower_score": 63
+      },
+      "spin_rpm": 2454,
+      "swing_weight": 107.7,
+      "twist_weight": 6.52,
+      "spin_durability": 4,
+      "youtube_videos": [],
+      "written_reviews": [
+        {
+          "author": "John Kew",
+          "site": "JohnKew Pickleball",
+          "url": "https://www.johnkewpickleball.com/neonic-neogrit-flx-review",
+          "quotes": [
+            "The Frost is a little stiffer, whippier and poppier.",
+            "KewCOR is 0.424 on the Frost and 0.422 on the Swift, both in the middle of the Power category.",
+            "Spin is Elite on both shapes: 2,454 RPM on the Frost and 2,404 RPM on the Swift.",
+            "Both shapes have a forgiving sweet spot, and to me the Swift felt the more forgiving of the two.",
+            "The soft feel hides the firepower. These do not feel like Power-category paddles in the hand, and the numbers say they are."
+          ],
+          "pros": [
+            "Elite spin (2,454 RPM)",
+            "Power-category firepower (KewCOR 0.424)",
+            "Forgiving sweet spot",
+            "Soft feel hides the power",
+            "Stiffer, whippier, poppier than Swift",
+            "Holds spin through cannon wear test (+6.8%)",
+            "USAP certified",
+            "1 year warranty",
+            "Great value at $110"
+          ],
+          "cons": [
+            "Soft feel not for everyone",
+            "Light swing weight (107.7) \u2014 not for players wanting heavy plow-through",
+            "Real-world durability still TBD (cannon test only)",
+            "No YouTube video available yet"
+          ],
+          "disclosure": "Neonic sent both production paddles for free, no editorial input. Results from production paddles."
+        }
+      ],
+      "consensus_topics": [
+        {
+          "topic": "Spin performance",
+          "consensus": "Elite spin at 2,454 RPM \u2014 holds through cannon wear test (+6.8%)",
+          "sources": [
+            "John Kew"
+          ]
+        },
+        {
+          "topic": "Power level",
+          "consensus": "Power-category firepower (KewCOR 0.424, firepower score 63/100) hidden by soft feel",
+          "sources": [
+            "John Kew"
+          ]
+        },
+        {
+          "topic": "Feel",
+          "consensus": "Soft and hollow feel that hides the true firepower",
+          "sources": [
+            "John Kew"
+          ]
+        },
+        {
+          "topic": "Value",
+          "consensus": "Priced like a budget paddle but measures like a premium one at $110",
+          "sources": [
+            "John Kew"
+          ]
+        }
+      ],
+      "best_for": [
+        "power",
+        "hybrid",
+        "full-foam",
+        "elite-spin",
+        "budget-friendly",
+        "soft-feel"
+      ],
+      "tags": [
+        "gen4",
+        "full-foam",
+        "elite-spin",
+        "power",
+        "hybrid",
+        "neogrit",
+        "soft-feel",
+        "forgiving",
+        "usap-certified",
+        "1-year-warranty"
+      ],
+      "retailers": [
+        {
+          "name": "Neonic",
+          "url": "https://neonicpickleball.com/products/neogrit-flx-frost",
+          "price": "$110 ($99 with JOHNKEW code)"
+        }
+      ]
+    },
+    {
+      "id": "neonic-neogrit-flx-swift",
+      "name": "Neonic NeoGrit FLX Swift",
+      "brand": "Neonic",
+      "category": "power",
+      "shape": "elongated",
+      "foam_type": "EPP",
+      "price_range": "$110",
+      "price_min": 110,
+      "price_max": 110,
+      "description": "Gen-4 full-foam elongated with NeoGrit surface. Elite spin (2,404 RPM) and Power-category firepower (KewCOR 0.422) in a soft-feeling, forgiving paddle. John Kew's favorite shape.",
+      "specs_source": "https://www.johnkewpickleball.com/neonic-neogrit-flx-review",
+      "measured_specs": {
+        "swing_weight": 110.2,
+        "twist_weight": 6.06,
+        "spin_rpm": 2404,
+        "balance_point": "241 mm",
+        "static_weight": "7.6 oz",
+        "shape_dims": "16.5 x 7.5",
+        "handle_length": "5.5\"",
+        "kewcor": 0.422,
+        "firepower_score": 62
+      },
+      "spin_rpm": 2404,
+      "swing_weight": 110.2,
+      "twist_weight": 6.06,
+      "spin_durability": 4,
+      "youtube_videos": [],
+      "written_reviews": [
+        {
+          "author": "John Kew",
+          "site": "JohnKew Pickleball",
+          "url": "https://www.johnkewpickleball.com/neonic-neogrit-flx-review",
+          "quotes": [
+            "The Swift felt softer, more forgiving and more controllable to me, and it is my favorite of the two.",
+            "KewCOR is 0.424 on the Frost and 0.422 on the Swift, both in the middle of the Power category.",
+            "Spin is Elite on both shapes: 2,454 RPM on the Frost and 2,404 RPM on the Swift.",
+            "My favorite shape is the Swift. It feels more controllable and softer to me."
+          ],
+          "pros": [
+            "Elite spin (2,404 RPM)",
+            "Power-category firepower (KewCOR 0.422)",
+            "Softer, more forgiving than Frost",
+            "More controllable",
+            "John Kew's favorite shape",
+            "Holds spin through cannon wear test",
+            "USAP certified",
+            "1 year warranty",
+            "Great value at $110"
+          ],
+          "cons": [
+            "Soft feel not for everyone",
+            "Light swing weight (110.2) \u2014 not for players wanting heavy plow-through",
+            "Real-world durability still TBD (cannon test only)",
+            "No YouTube video available yet"
+          ],
+          "disclosure": "Neonic sent both production paddles for free, no editorial input. Results from production paddles."
+        }
+      ],
+      "consensus_topics": [
+        {
+          "topic": "Spin performance",
+          "consensus": "Elite spin at 2,404 RPM \u2014 holds through cannon wear test",
+          "sources": [
+            "John Kew"
+          ]
+        },
+        {
+          "topic": "Power level",
+          "consensus": "Power-category firepower (KewCOR 0.422, firepower score 62/100) hidden by soft feel",
+          "sources": [
+            "John Kew"
+          ]
+        },
+        {
+          "topic": "Feel",
+          "consensus": "Softer and more forgiving than Frost \u2014 John Kew's favorite",
+          "sources": [
+            "John Kew"
+          ]
+        },
+        {
+          "topic": "Value",
+          "consensus": "Priced like a budget paddle but measures like a premium one at $110",
+          "sources": [
+            "John Kew"
+          ]
+        }
+      ],
+      "best_for": [
+        "power",
+        "elongated",
+        "full-foam",
+        "elite-spin",
+        "budget-friendly",
+        "soft-feel",
+        "controllable"
+      ],
+      "tags": [
+        "gen4",
+        "full-foam",
+        "elite-spin",
+        "power",
+        "elongated",
+        "neogrit",
+        "soft-feel",
+        "forgiving",
+        "controllable",
+        "usap-certified",
+        "1-year-warranty"
+      ],
+      "retailers": [
+        {
+          "name": "Neonic",
+          "url": "https://neonicpickleball.com/products/neogrit-flx-swift",
+          "price": "$110 ($99 with JOHNKEW code)"
+        }
+      ]
     }
   ]
 }

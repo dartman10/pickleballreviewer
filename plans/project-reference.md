@@ -306,6 +306,6 @@ Run these checks before every `build.py` run:
 - [x] Auto-related paddles section on each paddle page ✅ Done
 - [x] Paddle share buttons ✅ Done
 - [x] Submit sitemap to Google Search Console
-- [ ] Submit sitemap to Bing Webmaster Tools
+- [ ] Submit sitemap to Bing Webmaster Tools (optional — user reconsidering)
 - [x] Add Google Analytics to Google Search Console
 - [ ] Add 10+ more paddles (control/all-court category)
